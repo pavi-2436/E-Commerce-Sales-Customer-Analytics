@@ -9,6 +9,15 @@ An interactive Power BI project built using the **Brazilian E-Commerce Public Da
 ## 📌 Project Overview
 
 This project demonstrates an end-to-end data analytics workflow using Microsoft Power BI. Raw e-commerce datasets were prepared, modelled and transformed into interactive dashboards to support business analysis.
+## 📥 Download Power BI Project
+
+The complete interactive Power BI dashboard is available here:
+
+**[Download E-Commerce Analytics Dashboard (.pbix)](https://drive.google.com/file/d/1CyU97eVp5mOGVhHBsk5SKDlqjabzSIiO/view?usp=sharing)**
+
+*The file is hosted on Google Drive. Open the link to view or download the Power BI project.*
+
+**Note:** Microsoft Power BI Desktop is required to open and explore the `.pbix` file.
 
 The project currently contains two dashboard pages:
 
