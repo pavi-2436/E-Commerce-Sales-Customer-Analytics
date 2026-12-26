@@ -88,7 +88,7 @@ This dashboard presents:
 
 **Interactive slicers:** Purchase Date, Order Status and Product Category.
 
-![Sales Overview Dashboard](Dashboard_Screenshots/Sales_Overview.png)
+![Sales Overview Dashboard](Sales_Overview.jpg)
 
 ### 2. Payment Analysis Dashboard
 
@@ -104,7 +104,7 @@ This dashboard presents:
 
 **Interactive slicers:** Payment Method and Installment Count.
 
-![Payment Analysis Dashboard](Dashboard_Screenshots/Payment_Analysis.png)
+![Payment Analysis Dashboard](Payment_Analysis.jpg)
 
 ## 📐 Key DAX Measures
 
@@ -147,24 +147,62 @@ The project can be extended with:
 - Customer segmentation.
 - Advanced time-based analysis.
 - Predictive sales analytics.
+---
+
+## 📊 Dashboard Previews
+
+This project contains two interactive Power BI dashboard pages developed to analyse e-commerce sales performance and payment behaviour.
+
+### 1. Sales Overview Dashboard
+
+Provides insights into revenue performance, order volume, customer activity, product categories, order status and top sellers.
+
+![Sales Overview Dashboard](Sales_Overview.jpg)
+
+### 2. Payment Analysis Dashboard
+
+Explores payment methods, payment transactions, payment values and installment patterns.
+
+![Payment Analysis Dashboard](Payment_Analysis.jpg)
+
+---
 
 ## 📁 Project Files
 
-- Power BI Desktop project (`.pbix`)
-- Project documentation (`.pdf`)
-- Project presentation (`.pptx`)
-- Dashboard screenshots (`.png`)
+| File | Description |
+|---|---|
+| `Ecommerce_Analytics.pptx` | Project presentation |
+| `Sales_Overview.png` | Sales dashboard screenshot |
+| `Payment_Analysis.png` | Payment dashboard screenshot |
+
+## 📥 Download Power BI Dashboard
+
+[Download the Interactive Power BI Project (.pbix)](https://drive.google.com/file/d/1CyU97eVp5mOGVhHBsk5SKDlqjabzSIiO/view?usp=sharing)
+
+*Requires Microsoft Power BI Desktop to open.*
+
+## 📄 Project Documentation
+
+[View E-Commerce Analytics Project Report](Ecommerce_Analytics_report.pdf)
+
+## 🚀 Future Enhancements
+
+- Customer Experience Analysis
+- Delivery and Logistics Analysis
+- Customer Segmentation
+- Geographic Sales Analysis
+- Predictive Analytics
+
+---
 
 ## 👩‍💻 Author
 
 **Pavithira P.**
 
-MSc Applied Data Science Student  
-SRM Institute of Science and Technology
+MSc Applied Data Science Student | Aspiring Data Analyst
 
-- [LinkedIn](https://www.linkedin.com/in/pavithira2436/)
-- [GitHub](https://github.com/pavi-2436)
-
+- LinkedIn: https://www.linkedin.com/in/pavithira2436/
+- GitHub: https://github.com/pavi-2436v
 ---
 
 *Turning E-Commerce Data into Meaningful Business Insights.*
